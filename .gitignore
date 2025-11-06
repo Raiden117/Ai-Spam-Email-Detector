@@ -1,0 +1,6 @@
+model/saved/
+model/*.pt
+*.pkl
+*.safetensors
+credentials.json
+token.json
